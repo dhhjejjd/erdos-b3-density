@@ -58,3 +58,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Persistent modular biases in integer blocks](modular-blocks.md) gives an infinite construction and a modular obstruction at positive critical density.
 
 [Local additive energy in Bohr neighborhoods](bohr-energy.md) forces many short differences to recur in disjoint four-term configurations under positive critical lower density.
+
+[Tagged four-term incidences](tagged-incidence.md) couples small-element tags to recurrent signed triples via a product test set.
