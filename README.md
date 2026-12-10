@@ -50,3 +50,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Recurring small shifts](coupling.md) exclude a fixed localized measure of full Fourier dimension with positive frequency in a stationary scaling law.
 
 [A signed Mellin obstruction](phase.md) treats positive spectral growth indices under regular variation and recurrent power-decaying tags.
+
+[A signed phase budget](budget.md) bounds tag frequencies under logarithmic spectral growth alone.
