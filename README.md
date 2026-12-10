@@ -44,3 +44,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Singularity at typical geometric scales](stationary.md) extends the result to laws obtained by sampling arbitrary long intervals of scales.
 
 [Critical pair energy](energy.md) gives a local 2/3-energy bound for typical limits under positive lower counting density.
+
+[Fourier restrictions and normality](fourier.md) exclude every fixed affine missing-digit set from carrying mass in any scaling limit.
