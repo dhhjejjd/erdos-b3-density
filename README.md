@@ -74,3 +74,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Joint capacity for all moving pools](joint-capacity.md) treats fractional row participation, persistent Schur triples and a worst-case obstruction for the Bohr parameter.
 
 [Near-saturation of original-pool support](support-saturation.md) constructs common outputs via four-root orbits and gives a spectral upper bound for the weighted joint kernel.
+
+[Popular differences at a common threshold](popular-threshold.md) compares the two capacities and treats genuinely dense windows at fixed depth.
