@@ -40,3 +40,5 @@ Take ε=q⁻ᵏ and dilate all three coordinates by qᵏ. The product mass is mu
 If A(t) = t^(1/3) p(log_q t) + o(t^(1/3)) with positive, continuously differentiable, period-one p, then at scales qⁿ the limiting cumulative function is F(x)=x^(1/3)p(log_q x). Indeed the normalized count up to x converges to F(x) for each fixed x>0. Thus μ=dF is nonzero and absolutely continuous on the positive half-line, and F(qx)=q^(1/3)F(x). The theorem excludes every such asymptotic. More generally it suffices for dF to have any nonzero absolutely continuous component.
 
 Positive lower density alone gives neither dilation invariance of a subsequential limit nor an absolutely continuous component. The general conjecture remains open. The argument is an ordinary mathematical proof. The companion script exhaustively checks the finite injectivity step for subsets of a small interval and checks an example of the overlap calculation. The limiting and measure-theoretic steps have no proof-assistant formalization here.
+
+[Singularity at typical geometric scales](stationary.md) extends the result to laws obtained by sampling arbitrary long intervals of scales.
