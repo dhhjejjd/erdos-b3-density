@@ -42,3 +42,5 @@ If A(t) = t^(1/3) p(log_q t) + o(t^(1/3)) with positive, continuously differenti
 Positive lower density alone gives neither dilation invariance of a subsequential limit nor an absolutely continuous component. The general conjecture remains open. The argument is an ordinary mathematical proof. The companion script exhaustively checks the finite injectivity step for subsets of a small interval and checks an example of the overlap calculation. The limiting and measure-theoretic steps have no proof-assistant formalization here.
 
 [Singularity at typical geometric scales](stationary.md) extends the result to laws obtained by sampling arbitrary long intervals of scales.
+
+[Critical pair energy](energy.md) gives a local 2/3-energy bound for typical limits under positive lower counting density.
