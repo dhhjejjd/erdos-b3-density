@@ -56,3 +56,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [A local model with no admissible power-decaying tag](no-tags.md) separates the spectral growth and triple-density conditions from the single-shell phase hypothesis.
 
 [Persistent modular biases in integer blocks](modular-blocks.md) gives an infinite construction and a modular obstruction at positive critical density.
+
+[Local additive energy in Bohr neighborhoods](bohr-energy.md) forces many short differences to recur in disjoint four-term configurations under positive critical lower density.
