@@ -70,3 +70,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Density-preserving thinning with fixed-shift gaps](gap-thinning.md) separates element density from permanent bounded-gap return of individual triple differences.
 
 [Joint constraints for moving differences](moving-differences.md) gives exact turnover and Schur counts, translate-packing bounds, and simultaneous Bohr filters.
+
+[Joint capacity for all moving pools](joint-capacity.md) treats fractional row participation, persistent Schur triples and a worst-case obstruction for the Bohr parameter.
