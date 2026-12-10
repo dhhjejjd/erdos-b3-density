@@ -54,3 +54,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [A signed phase budget](budget.md) bounds tag frequencies under logarithmic spectral growth alone.
 
 [A local model with no admissible power-decaying tag](no-tags.md) separates the spectral growth and triple-density conditions from the single-shell phase hypothesis.
+
+[Persistent modular biases in integer blocks](modular-blocks.md) gives an infinite construction and a modular obstruction at positive critical density.
