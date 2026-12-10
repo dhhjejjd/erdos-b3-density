@@ -60,3 +60,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Local additive energy in Bohr neighborhoods](bohr-energy.md) forces many short differences to recur in disjoint four-term configurations under positive critical lower density.
 
 [Tagged four-term incidences](tagged-incidence.md) couples small-element tags to recurrent signed triples via a product test set.
+
+[Comparable-window constants and shared negative pairs](window.md) gives a one-block overlap theorem and finite examples at the critical nominal ratio.
