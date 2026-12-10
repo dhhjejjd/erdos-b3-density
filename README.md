@@ -62,3 +62,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Tagged four-term incidences](tagged-incidence.md) couples small-element tags to recurrent signed triples via a product test set.
 
 [Comparable-window constants and shared negative pairs](window.md) gives a one-block overlap theorem and finite examples at the critical nominal ratio.
+
+[Fixed old elements in distant windows](fixed-tags.md) separates subsequential persistence of common outputs from the uniform lower-density question.
