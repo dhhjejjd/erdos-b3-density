@@ -48,3 +48,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Fourier restrictions and normality](fourier.md) exclude every fixed affine missing-digit set from carrying mass in any scaling limit.
 
 [Recurring small shifts](coupling.md) exclude a fixed localized measure of full Fourier dimension with positive frequency in a stationary scaling law.
+
+[A signed Mellin obstruction](phase.md) treats positive spectral growth indices under regular variation and recurrent power-decaying tags.
