@@ -66,3 +66,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Fixed old elements in distant windows](fixed-tags.md) separates subsequential persistence of common outputs from the uniform lower-density question.
 
 [Common tags throughout a continuous scale range](contiguous.md) gives polynomially many shared old differences in every geometric window from H to H².
+
+[Density-preserving thinning with fixed-shift gaps](gap-thinning.md) separates element density from permanent bounded-gap return of individual triple differences.
