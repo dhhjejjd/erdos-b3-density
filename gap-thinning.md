@@ -27,7 +27,7 @@ For any six elements in C, the difference of the two three-term sums has phase o
 Choose an infinite list dⱼ in which each positive integer occurs infinitely often. For instance concatenate the lists (1), (1,2), (1,2,3), …. Let λⱼ=(1−1/(j+1))/6 and eⱼ=2⁻ʲ. Choose one condition Cⱼ as above for (λⱼ,dⱼ), and let Eⱼ(n) count its hits among the first n original elements. Choose increasing indices Nⱼ sufficiently large that
 
 * |Eⱼ(n)−λⱼn|≤eⱼ n for all n≥Nⱼ;
-* Nⱼ₊₁≥2Nⱼ and a_(Nⱼ₊₁)≥a_(Nⱼ)^(j+1).
+* Nⱼ₊₁≥2Nⱼ and a_(Nⱼ₊₁)>a_(Nⱼ)^(j+1).
 
 This is possible recursively: once the conditions have been fixed, both the required convergence thresholds and the preceding endpoint are known. Use Cⱼ on indices Nⱼ<i≤Nⱼ₊₁ to decide which elements to keep. The initial finite segment is immaterial.
 
@@ -35,7 +35,7 @@ For a prefix ending at n in stage j, the absolute difference between the retaine
 $$\sum_{i<j} e_i(N_{i+1}+N_i)+e_j(n+N_j).$$
 This is o(n). Indeed split off finitely many old stages, then bound the errors of the remaining ones by their supremum times O(n), since doubling gives ∑_{i<j}N_{i+1}≤2Nⱼ≤2n. The prescribed average tends to 1/6 since λᵢ→1/6. Taking n=A(x) proves the density conclusion on all prefixes, including ones in the interior of a long stage.
 
-At any occurrence j of d choose H=a_(Nⱼ). All retained elements in (H,H^(j+1)] belong to Cⱼ. Restriction to (H,Hᴹ] works as soon as j+1≥M. This proves the gap assertion for one and the same B and for all d,M.
+At any occurrence j of d choose H=a_(Nⱼ). Since H^(j+1)<a_(Nⱼ₊₁), every original element in (H,H^(j+1)] has index strictly between the two stage endpoints and is tested by Cⱼ. All retained elements there belong to Cⱼ. Restriction to (H,Hᴹ] works as soon as j+1≥M. This proves the gap assertion for one and the same B and for all d,M.
 
 ## Consequence for the quantifiers in problem 41
 
