@@ -72,3 +72,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Joint constraints for moving differences](moving-differences.md) gives exact turnover and Schur counts, translate-packing bounds, and simultaneous Bohr filters.
 
 [Joint capacity for all moving pools](joint-capacity.md) treats fractional row participation, persistent Schur triples and a worst-case obstruction for the Bohr parameter.
+
+[Near-saturation of original-pool support](support-saturation.md) constructs common outputs via four-root orbits and gives a spectral upper bound for the weighted joint kernel.
