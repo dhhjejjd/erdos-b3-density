@@ -46,3 +46,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Critical pair energy](energy.md) gives a local 2/3-energy bound for typical limits under positive lower counting density.
 
 [Fourier restrictions and normality](fourier.md) exclude every fixed affine missing-digit set from carrying mass in any scaling limit.
+
+[Recurring small shifts](coupling.md) exclude a fixed localized measure of full Fourier dimension with positive frequency in a stationary scaling law.
