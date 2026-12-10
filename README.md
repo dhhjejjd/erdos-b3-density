@@ -64,3 +64,5 @@ Positive lower density alone gives neither dilation invariance of a subsequentia
 [Comparable-window constants and shared negative pairs](window.md) gives a one-block overlap theorem and finite examples at the critical nominal ratio.
 
 [Fixed old elements in distant windows](fixed-tags.md) separates subsequential persistence of common outputs from the uniform lower-density question.
+
+[Common tags throughout a continuous scale range](contiguous.md) gives polynomially many shared old differences in every geometric window from H to H².
